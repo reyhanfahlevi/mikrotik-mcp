@@ -14,7 +14,7 @@ async function main() {
     const client = new MikroTikClient(config);
     const server = new McpServer({
         name: "mikrotik-mcp",
-        version: "0.1.0",
+        version: "0.1.1",
     });
     // Register read-only tool modules
     registerSystemTools(server, client);
