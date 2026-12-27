@@ -1,4 +1,4 @@
-import { Agent } from "undici";
+import { Agent, fetch } from "undici";
 export class MikroTikClient {
     config;
     baseUrl;
@@ -42,7 +42,6 @@ export class MikroTikClient {
                 method: "GET",
                 headers,
                 signal: controller.signal,
-                // @ts-ignore undici dispatcher
                 dispatcher: this.agent,
             });
             const responseText = await response.text();

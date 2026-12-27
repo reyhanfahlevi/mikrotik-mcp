@@ -1,4 +1,4 @@
-import { Agent } from "undici";
+import { Agent, fetch } from "undici";
 import { MikroTikConfig } from "./types.js";
 
 export class MikroTikClient {
@@ -58,7 +58,6 @@ export class MikroTikClient {
         method: "GET",
         headers,
         signal: controller.signal,
-        // @ts-ignore undici dispatcher
         dispatcher: this.agent,
       });
 
